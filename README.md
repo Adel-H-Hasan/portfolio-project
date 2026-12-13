@@ -1,69 +1,21 @@
-# portfolio-project
+# Adel Hasan — Portfolio
 
-A responsive personal portfolio website built with HTML and CSS to showcase my skills, projects, experience, and contact information as a Software Engineer.
+Personal portfolio for Adel Hasan, Software Engineering graduate and full stack developer in Amman, Jordan.
 
-# Adel Hasan — Personal Portfolio
+## Live site
 
-Welcome to my personal portfolio website! 👋
+[Open the portfolio](https://adel-h-hasan.github.io/portfolio-project/)
 
-I’m **Adel Hasan**, a Software Engineer passionate about building modern, responsive, and user-friendly websites and applications.
+## Contents
 
-## 🚀 About the Project
+- Responsive introduction, background, experience, education, skills, and contact details
+- Five project cards with local screenshots and links to their GitHub repositories
+- Adel's portrait and contact links
 
-This portfolio website was created to showcase my:
+## Run locally
 
-- Skills
-- Projects
-- Experience
-- Services
-- Contact information
+Open `index.html` in a browser. This static site uses HTML, CSS, and vanilla JavaScript and does not need a build step.
 
-The website is designed to be **responsive**, so it works across desktop, tablet, and mobile devices.
+## Responsive layout
 
-## 🛠️ Technologies
-
-- HTML5
-- CSS3
-- Flexbox
-- CSS Grid
-- Bootstrap
-- Responsive Web Design
-
-## ✨ Features
-
-- Responsive design
-- Modern and clean interface
-- Navigation bar
-- About section
-- Skills section
-- Projects section
-- Services section
-- Contact section
-- Light/Dark mode
-
-## 📂 Project Structure
-
-```text
-portfolio/
-│
-├── index.html
-├── style.css
-├── images/
-└── README.md
-```
-
-## demo live link
-
-https://adel-h-hasan.github.io/portfolio-project/
-
-## figma link
-
-https://www.figma.com/design/btKPmW1cK3ycK1pXQRMx8C/Untitled?node-id=20-2&t=EiCq0I5sHDJU3eoa-1
-
-**Adel Hasan**
-
-- GitHub: [Adel-H-Hasan](https://github.com/Adel-H-Hasan)
-
----
-
-⭐ Feel free to explore the project and check out my other repositories!
+The layout adapts at 900px, 680px, and 390px: the hero and content grids collapse for narrow screens, project cards become a single column, and navigation and spacing adjust for phone widths.
